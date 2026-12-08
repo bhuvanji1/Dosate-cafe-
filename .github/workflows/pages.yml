@@ -22,9 +22,8 @@ jobs:
         uses: actions/checkout@v4
       - name: Prepare website files
         run: |
-          mkdir site extracted
-          unzip website.zip -d extracted
-          cp -R extracted/dosate-cafe-website/. site/
+          mkdir site
+          cp index.html site/
       - name: Upload Pages artifact
         uses: actions/upload-pages-artifact@v3
         with:
